@@ -2,7 +2,7 @@
 
 ## 🚀 Your Fully Functional Property Management System is Ready!
 
-This is a complete, production-ready property management application with authentication, CRUD operations, and real-time data management.
+This is a complete, production-ready property management application with authentication, CRUD operations, and real-time data management
 
 ## ✅ What's Been Built
 
